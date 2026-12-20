@@ -7,6 +7,14 @@ Digital services for growing brands — practical digital marketing, e-commerce 
 
 ## Latest tips
 
+### 2026-12-20 — Online Business Tips for Small Businesses in the USA: Fix Broken Website Links Before the New Year
+
+Shoppers and search engines both lose trust when a link leads nowhere. This week, click through your homepage, product pages, and footer links, and fix or redirect anything that returns an error. Pay special attention to old holiday offer pages, PDF downloads, and social media links in your bio — a five-minute link check now means January visitors land on working pages instead of dead ends.
+
+More digital marketing and online business support for US small businesses: https://smmusahub.com · Telegram: https://t.me/smmusahub
+
+#DigitalMarketing #SmallBusinessUSA #OnlineBusiness #EcommerceTips #SMMUSAHub
+
 ### 2026-12-20 — Social Media Marketing Tips for Small Businesses in the USA: Plan January Content Now While Holiday Questions Are Fresh
 
 The questions US customers ask during the holiday rush are a free content plan for January. While they are still fresh, write down the topics that came up again and again — delivery times, gift wrapping, returns, setup help, or how to choose the right size or plan.
