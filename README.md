@@ -7,6 +7,21 @@ Digital services for growing brands — practical digital marketing, e-commerce 
 
 ## Latest tips
 
+### 2026-12-20 — Social Media Marketing Tips for Small Businesses in the USA: Plan January Content Now While Holiday Questions Are Fresh
+
+The questions US customers ask during the holiday rush are a free content plan for January. While they are still fresh, write down the topics that came up again and again — delivery times, gift wrapping, returns, setup help, or how to choose the right size or plan.
+
+- Turn each repeated question into one helpful post: a short how-to, a quick checklist, or a 30-second explainer your audience can save and share.
+- Mix in one behind-the-scenes post a week so followers see the real people and process behind your small business.
+- Batch the work: draft captions and pick images for the whole week in one sitting, then schedule posts for the times your US audience is actually online.
+- End every post with one simple next step — visit a guide, reply with a question, or message support — instead of asking for everything at once.
+
+Planning ahead keeps your feed consistent when January gets busy, and content built on real customer questions earns trust far better than generic promotions.
+
+More practical digital marketing and online business support tips from SMM USA Hub: https://smmusahub.com — chat with us on Telegram: https://t.me/smmusahub
+
+#SocialMediaMarketing #SmallBusinessUSA #DigitalMarketingTips #ContentMarketing #OnlineBusiness
+
 ### 2026-12-20 — E-commerce Product Page Tips for US Small Businesses: Write Benefit-First Descriptions That Help Shoppers Buy With Confidence
 
 US shoppers skim product pages in seconds, so lead with the benefit, not the feature list. Start each description with one plain sentence about the problem your product solves or the result it delivers, then back it up with specifics:
