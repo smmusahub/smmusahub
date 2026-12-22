@@ -7,6 +7,21 @@ Digital services for growing brands — practical digital marketing, e-commerce 
 
 ## Latest tips
 
+### 2026-12-22 — Social Media Video Tips for Small Businesses in the USA: Add Captions So Busy Customers Can Watch Without Sound
+
+Many US shoppers scroll social feeds at work, on transit, or late at night with the sound off, so a helpful video without captions can lose them in the first two seconds. Captions turn that silent scroll into a real chance to explain your offer clearly.
+
+- Put the main point in the first caption line, for example the problem you solve or the result customers get, instead of a slow introduction.
+- Keep each caption short enough to read at a glance, and check names, prices, and dates by hand because auto-captions often get them wrong.
+- Use large, high-contrast text that stays clear of buttons and profile icons at the bottom of the screen.
+- End with one simple next step on screen, such as visiting your guide or messaging support with a question.
+
+Captions also make your videos easier for deaf and hard-of-hearing customers to enjoy, so one small habit improves both reach and accessibility for your small business.
+
+More practical digital marketing and online business support tips from SMM USA Hub: https://smmusahub.com — chat with us on Telegram: https://t.me/smmusahub
+
+#SocialMediaMarketing #SmallBusinessUSA #DigitalMarketing #VideoMarketing #OnlineBusiness
+
 ### 2026-12-22 — SEO Tips for Small Businesses in the USA: Write Descriptive Image Alt Text That Helps Shoppers and Search Engines
 
 Product and service photos do a lot of selling for US online stores, but search engines cannot "see" those images the way people do. Clear alt text explains each important image in a few plain words, which helps your pages show up for relevant searches and makes your site easier to use with a screen reader.
@@ -190,17 +205,3 @@ Clear cutoff dates reduce "where is my order?" messages, prevent disappointed gi
 Learn more at https://smmusahub.com or message us on Telegram: https://t.me/smmusahub
 
 #DigitalMarketing #EcommerceTips #SmallBusinessUSA #OnlineBusiness #CustomerSupport
-
-### 2026-12-17 — E-commerce Growth Tips for Small Business: Answer Buying Questions With a Clear FAQ
-
-Many shoppers leave an online store not because the price is wrong, but because a simple question goes unanswered. A clear FAQ can turn hesitation into a confident purchase.
-
-- Collect the five questions customers ask you most often, then answer each one in two or three plain sentences.
-- Put delivery times, return rules, and payment options where shoppers can find them without hunting through menus.
-- Keep every answer current; an outdated shipping promise hurts trust more than having no FAQ at all.
-- End each answer with one clear next step, such as how to contact support, so visitors never hit a dead end.
-
-Clear answers build confidence, reduce repetitive support messages, and help ready buyers complete their purchase with less friction.
-
-Learn more at https://smmusahub.com or message us on Telegram: https://t.me/smmusahub
-#DigitalMarketing #EcommerceTips #SmallBusiness #OnlineBusiness #CustomerSupport
