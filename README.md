@@ -7,6 +7,21 @@ Digital services for growing brands — practical digital marketing, e-commerce 
 
 ## Latest tips
 
+### 2026-12-22 — SEO Tips for Small Businesses in the USA: Write Descriptive Image Alt Text That Helps Shoppers and Search Engines
+
+Product and service photos do a lot of selling for US online stores, but search engines cannot "see" those images the way people do. Clear alt text explains each important image in a few plain words, which helps your pages show up for relevant searches and makes your site easier to use with a screen reader.
+
+- Describe what is actually in the photo, for example "blue insulated travel mug on a kitchen counter" instead of "IMG_2041" or "best product ever".
+- Use a natural keyword only when it truly fits the image; never stuff a list of search phrases into every picture.
+- Keep it short and specific, and skip "image of" — screen readers already announce that it is an image.
+- Leave purely decorative images with empty alt text so assistive tools can skip them, and check your homepage and best-selling product pages first.
+
+Good alt text is a small, one-time fix that keeps working: it supports accessibility, strengthens your SEO, and helps ready buyers find exactly what you sell.
+
+More practical digital marketing and online business support tips from SMM USA Hub: https://smmusahub.com — chat with us on Telegram: https://t.me/smmusahub
+
+#SEOTips #SmallBusinessUSA #DigitalMarketing #EcommerceTips #OnlineBusiness
+
 ### 2026-12-22 - Digital Marketing Tips for Small Business: Use Simple Customer Support Response Templates to Reply Faster Without Sounding Robotic
 
 Fast, helpful replies can turn a worried shopper into a confident buyer, but writing every answer from scratch slows a small team down. Build a small library of templates for common questions such as shipping times, returns, setup help, and order status, then personalize each reply before sending.
